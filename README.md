@@ -1,2 +1,0 @@
-# Keluarga-aman
-abcdefg 
